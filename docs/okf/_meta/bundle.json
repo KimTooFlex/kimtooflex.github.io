@@ -6,7 +6,7 @@
     "description": "",
     "url": "https://kimtoo.net",
     "generated_by": "@docmd/plugin-okf",
-    "generated_at": "2026-09-02T18:39:56.663Z",
+    "generated_at": "2026-12-13T09:39:07.895Z",
     "default_type": "concept"
   },
   "stats": {
@@ -331,7 +331,7 @@
     {
       "id": "faq",
       "type": "concept",
-      "title": "KimTools / FAQ",
+      "title": "Frequently Asked `Questions`",
       "path": "/faq/",
       "file": "concepts/faq.md",
       "locale": "",

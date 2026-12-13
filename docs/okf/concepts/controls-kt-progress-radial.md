@@ -4,10 +4,10 @@ title: "KimTools / Controls / ProgressRadial"
 description: "A customizable circular progress indicator with gradient arcs, independent cap styles, sub/superscript annotations, and smooth animation support."
 source: "https://kimtoo.net/controls/kt-progress-radial/"
 path: /controls/kt-progress-radial/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.404Z"
+  generated_at: "2026-12-13T09:39:07.814Z"
 ---
 ---
 title: "KimTools / Controls / ProgressRadial"

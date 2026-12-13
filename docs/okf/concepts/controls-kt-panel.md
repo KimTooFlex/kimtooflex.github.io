@@ -4,10 +4,10 @@ title: "KimTools / Controls / Panel"
 description: "A modern, fully customizable panel control for WinForms. It acts as an advanced container for grouping and styling related content."
 source: "https://kimtoo.net/controls/kt-panel/"
 path: /controls/kt-panel/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.351Z"
+  generated_at: "2026-12-13T09:39:07.793Z"
 ---
 ---
 title: "KimTools / Controls / Panel"

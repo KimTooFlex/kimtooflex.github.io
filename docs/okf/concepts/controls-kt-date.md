@@ -4,10 +4,10 @@ title: "KimTools / Controls / Date"
 description: "A modern, highly customizable Date Picker control for WinForms supporting custom icons, border radius, theme color styling, and alignment modes."
 source: "https://kimtoo.net/controls/kt-date/"
 path: /controls/kt-date/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.273Z"
+  generated_at: "2026-12-13T09:39:07.765Z"
 ---
 ---
 title: "KimTools / Controls / Date"

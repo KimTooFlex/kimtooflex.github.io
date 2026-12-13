@@ -285,7 +285,7 @@
     },
     {
       "title": "Release Notes",
-      "path": "https://store.kimtoo.net/?section=0JNqmLFulvHeku3QucyOJg%3D%3D",
+      "path": "https://kimtoo.net/store/",
       "icon": "history",
       "external": true
     },
@@ -305,8 +305,20 @@
         },
         {
           "title": "Store",
-          "path": "https://store.kimtoo.net",
+          "path": "https://kimtoo.net/store/",
           "icon": "shopping-cart",
+          "external": true
+        },
+        {
+          "title": "Themes",
+          "path": "https://kimtoo.net/theme/",
+          "icon": "palette",
+          "external": true
+        },
+        {
+          "title": "Icons",
+          "path": "https://kimtoo.net/icons/",
+          "icon": "shapes",
           "external": true
         },
         {
@@ -322,9 +334,9 @@
           "external": true
         },
         {
-          "title": "Services",
-          "path": "https://www.upwork.com/services/product/development-it-a-beautiful-modern-windows-app-template-1963837364232065163?ref=project_share&tier=1",
-          "icon": "briefcase",
+          "title": "Community",
+          "path": "https://portal.kimtoo.net",
+          "icon": "users",
           "external": true
         }
       ]

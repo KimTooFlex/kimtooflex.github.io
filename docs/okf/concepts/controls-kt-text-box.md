@@ -4,10 +4,10 @@ title: "KimTools / Controls / TextBox"
 description: "An enhanced, highly flexible text input control for Modern WinForms supporting custom styles, SVG icons, and automatic casing."
 source: "https://kimtoo.net/controls/kt-text-box/"
 path: /controls/kt-text-box/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.556Z"
+  generated_at: "2026-12-13T09:39:07.850Z"
 ---
 ---
 title: "KimTools / Controls / TextBox"

@@ -4,10 +4,10 @@ title: "Getting Started"
 description: "Modern WinForms controls, Components, and theming for .NET -single assembly, one-time license, zero dependencies."
 source: "https://kimtoo.net/"
 path: /
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.582Z"
+  generated_at: "2026-12-13T09:39:07.877Z"
 ---
 ---
 title: "Getting Started"

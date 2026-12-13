@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Generated docs search index
+Disallow: /docs/_docmd-search/
+
+Sitemap: https://kimtoo.net/sitemap.xml

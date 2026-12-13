@@ -4,10 +4,10 @@ title: "KimTools / Components / PopOver"
 description: "An extender provider that turns any control into a popover trigger, showing a target control in a dropdown with configurable direction, shadow, and lifecycle events."
 source: "https://kimtoo.net/components/kt-pop-over/"
 path: /components/kt-pop-over/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.209Z"
+  generated_at: "2026-12-13T09:39:07.754Z"
 ---
 ---
 title: "KimTools / Components / PopOver"

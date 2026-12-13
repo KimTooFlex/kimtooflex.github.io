@@ -4,10 +4,10 @@ title: "KimTools / Controls / Shapes"
 description: "A versatile shape renderer supporting circles, ovals, squares, rectangles, polygons (3 to 16 sides), and lines with independent fill opacity, border, rotation, and side-count control."
 source: "https://kimtoo.net/controls/kt-shapes/"
 path: /controls/kt-shapes/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.471Z"
+  generated_at: "2026-12-13T09:39:07.830Z"
 ---
 ---
 title: "KimTools / Controls / Shapes"

@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>KimTools – Modern UI Framework for WinForms C# | VB.NET</title>
+    <title>KimTools – Build Beautiful WinForms, Design-First &amp; AI-Ready</title>
     <meta name="description"
-          content="KimTools Modern UI Framework Framework & SDK for WinForms C# | VB.NET. 35+ controls, 35+ themes, 10,000+ SVG icons. .NET 4.6 through .NET 9."/>
+          content="KimTools is the design-first way to build beautiful WinForms apps: 40+ designer-native controls, 35+ themes, 10,000+ icons and an llms.txt that teaches AI assistants to write code that stays editable in the Visual Studio designer."/>
     <meta name="keywords"
-          content="WinForms UI, C# WinForms controls, VB.NET WinForms, .NET UI framework, WinForms theming, modern WinForms, KimTools"/>
+          content="WinForms UI, C# WinForms controls, VB.NET WinForms, .NET UI framework, WinForms theming, modern WinForms, designer-compatible WinForms, AI WinForms, llms.txt, KimTools"/>
     <meta name="author" content="Kimutai Kipngetich"/>
-    <meta property="og:title" content="KimTools – Modern WinForms UI Framework"/>
+    <meta property="og:title" content="KimTools – Build Beautiful WinForms, Design-First &amp; AI-Ready"/>
     <meta property="og:description"
-          content="Upgrade WinForms apps with modern UI controls, theming, and high performance."/>
+          content="Designer-native WinForms controls, themes and icons — plus machine-readable context that teaches AI assistants to write designer-compatible code."/>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://kimtoo.net"/>
     <meta property="og:image" content="https://kimtoo.net/images/top_img.png"/>
     <link rel="icon" href="favicon.ico"/>
+    <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="KimTools LLM context"/>
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="KimTools LLM index"/>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -377,7 +379,47 @@
             opacity: 0;
             animation: fadeUp 0.6s ease forwards;
         }
+
+        /* Theme preset swatches */
+        .theme-swatch {
+            background: var(--swatch-base, #15111D);
+            border: 1px solid var(--swatch-border, rgba(255, 255, 255, 0.08));
+        }
+
+        .theme-swatch-dot {
+            background: var(--swatch-primary, #8B5CF6);
+        }
+
+        .theme-swatch-dot.secondary {
+            background: var(--swatch-secondary, #F97316);
+        }
+
+        .theme-swatch-dot.accent {
+            background: var(--swatch-accent, #F472B6);
+        }
     </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "KimTools.WinForms",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows",
+      "description": "Design-first WinForms UI framework with 40+ designer-native controls, 35+ themes, 10,000+ SVG icons and machine-readable llms.txt context for AI coding assistants.",
+      "url": "https://kimtoo.net",
+      "offers": [
+        {"@type": "Offer", "name": "KimTools PLUS", "price": "14.00", "priceCurrency": "USD", "url": "https://kimtoo.net/#pricing"},
+        {"@type": "Offer", "name": "KimTools Framework", "price": "8.00", "priceCurrency": "USD", "url": "https://kimtoo.net/#pricing"},
+        {"@type": "Offer", "name": "KimTools Core", "price": "8.00", "priceCurrency": "USD", "url": "https://kimtoo.net/#pricing"}
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Kimutai Kipngetich",
+        "url": "https://kimtoo.net"
+      }
+    }
+    </script>
 </head>
 
 <body class="transition-colors duration-300">
@@ -491,10 +533,12 @@
                     <!-- Left: Text -->
                     <div>
                         <!-- Label -->
-                        <div class="flex items-center gap-3 mb-6 animate-fade-up">
+                        <div class="flex flex-wrap items-center gap-3 mb-6 animate-fade-up">
                             <span class="pill" style="background: rgba(59,130,246,0.12); color: #3B82F6;">
-                                For WinForms
-                                Developers
+                                Design-first
+                            </span>
+                            <span class="pill" style="background: rgba(168,85,247,0.12); color: #A855F7;">
+                                AI-ready
                             </span>
                             <span class="text-xs opacity-50 font-mono">
                                 //&nbsp;<span v-text="latestVersion"></span>
@@ -506,21 +550,20 @@
                         <h1 class="font-display font-800 leading-tight mb-6 animate-fade-up delay-100"
                             :class="isDark ? 'text-white' : 'text-gray-900'"
                             style="font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -0.02em;">
-                            Modern <span class="grad-green">
-                                UI
-                                Framework
-                            </span>for<br />
-                            <span class="font-mono" style="font-size:0.85em; opacity: 0.7;">
-                                { <span class="font-bold">.NET</span> <span class="grad-fire font-bold">WinForms</span> }
+                            Beautiful <span class="grad-green">
+                                WinForms
+                            </span>.<br />
+                            <span class="font-mono" style="font-size:0.72em; opacity: 0.75;">
+                                { Design-first · <span class="grad-fire font-bold">AI-ready</span> }
                             </span>
                         </h1>
 
                         <!-- Subtext -->
                         <p class="mb-8 leading-relaxed text-sm animate-fade-up delay-200"
                            :class="isDark ? 'text-gray-400' : 'text-gray-600'">
-                            An elegant suite of intuitive <span class="grad-purple font-bold">UI controls</span>,
-                            components, and libraries <br> perfectly polished to
-                            deliver an efficient, aesthetically pleasing Apps and world-class <span class="grad-fire font-bold">developer experience</span>.
+                            40+ <span class="grad-purple font-bold">designer-native controls</span>, 35+ themes and 10,000+
+                            icons — plus an <span class="grad-fire font-bold">llms.txt</span> that teaches Copilot, Cursor
+                            and Claude to write WinForms code that actually opens in the Visual Studio designer.
                         </p>
 
                         <!-- Feature list -->
@@ -560,11 +603,11 @@
                                 </a>
 
 
-                                <a href="./docs/"
-                                   data-analytics="Kimtools Docs CTA"
+                                <a href="#ai"
+                                   data-analytics="Kimtools AI CTA"
                                    class="flex items-center justify-center gap-3 px-8 py-4 font-bold rounded-xl transition-all duration-200 active:scale-[0.97] hover:brightness-95 hover:shadow-md hover:-translate-y-0.5"
                                    :class="isDark ? 'bg-slate-200 text-black' : 'bg-slate-800 text-white'">
-                                    Read the docs
+                                    See the AI workflow
                                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
                                          fill="none" stroke="currentColor" stroke-width="2.5">
                                         <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -572,7 +615,15 @@
                                 </a>
                             </div>
 
-
+                            <a href="./docs/" data-analytics="Kimtools Docs CTA"
+                               class="mt-4 inline-flex items-center gap-2 text-xs font-mono transition-colors w-fit"
+                               :class="isDark ? 'text-gray-500 hover:text-white' : 'text-gray-500 hover:text-gray-900'">
+                                Or browse the documentation
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                     fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
                         </div>
                     </div>
 
@@ -930,46 +981,117 @@
                         </div>
                     </div>
 
-                    <p class="text-center text-xs mt-8 opacity-50" :class="isDark ? 'text-gray-500' : 'text-gray-500'">
-                        ℹ️ The Free Edition is temporarily down for maintenance.
-                    </p>
+                </div>
 
+                <!-- Trust + pricing FAQ (visible with cards and payment panel) -->
+                <div class="mt-16 grid lg:grid-cols-3 gap-6">
+                    <div class="rounded-2xl p-6 border" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <p class="text-xs font-mono uppercase tracking-widest mb-2" style="color:#3B82F6;">License</p>
+                        <p class="text-sm leading-relaxed" :class="isDark ? 'text-gray-300' : 'text-gray-700'">
+                            Per-developer, design-time license. Activate by email on first launch; runtime
+                            distribution of your apps is royalty-free.
+                        </p>
+                    </div>
+                    <div class="rounded-2xl p-6 border" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <p class="text-xs font-mono uppercase tracking-widest mb-2" style="color:#7C3AED;">Proof</p>
+                        <p class="text-sm leading-relaxed" :class="isDark ? 'text-gray-300' : 'text-gray-700'">
+                            Built by the creator of the Bunifu Framework and a multi-year Microsoft MVP.
+                            <a href="./docs/licensing/" class="underline" style="color:#A855F7;">Read the license terms</a>.
+                        </p>
+                    </div>
+                    <div class="rounded-2xl p-6 border" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <p class="text-xs font-mono uppercase tracking-widest mb-2" style="color:#FF6B35;">AI-ready</p>
+                        <p class="text-sm leading-relaxed" :class="isDark ? 'text-gray-300' : 'text-gray-700'">
+                            Every license includes the <code>llms.txt</code> context, so Copilot, Cursor and Claude
+                            write code that stays editable in the designer.
+                            <a href="#ai" class="underline" style="color:#FF6B35;">See the workflow</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-10 grid md:grid-cols-2 gap-4">
+                    <details class="rounded-xl p-5 border cursor-pointer" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <summary class="text-sm font-bold" :class="isDark ? 'text-white' : 'text-gray-900'">Will it work with my .NET version?</summary>
+                        <p class="mt-3 text-xs leading-relaxed" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                            KimTools targets .NET Framework 4.6.2+ and .NET 8/9/10. Pick the Framework or Core tier
+                            for your stack, or PLUS for both.
+                        </p>
+                    </details>
+                    <details class="rounded-xl p-5 border cursor-pointer" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <summary class="text-sm font-bold" :class="isDark ? 'text-white' : 'text-gray-900'">Can I upgrade a tier later?</summary>
+                        <p class="mt-3 text-xs leading-relaxed" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                            Yes. Contact support with your order email and pay the difference; your activation is
+                            carried over.
+                        </p>
+                    </details>
+                    <details class="rounded-xl p-5 border cursor-pointer" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <summary class="text-sm font-bold" :class="isDark ? 'text-white' : 'text-gray-900'">What does “lifetime” include?</summary>
+                        <p class="mt-3 text-xs leading-relaxed" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                            A one-time purchase with unlimited activations and updates for the major version you buy.
+                        </p>
+                    </details>
+                    <details class="rounded-xl p-5 border cursor-pointer" :class="isDark ? 'card-dark border-white/10' : 'card-light border-black/10'">
+                        <summary class="text-sm font-bold" :class="isDark ? 'text-white' : 'text-gray-900'">Do you offer team or company licenses?</summary>
+                        <p class="mt-3 text-xs leading-relaxed" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                            Yes — a license is per developer, so a team buys one seat each. Email
+                            <a href="mailto:support@kimtoo.net" class="underline">support@kimtoo.net</a> for invoices
+                            and volume pricing.
+                        </p>
+                    </details>
                 </div>
                 </section>
 
-                <!-- ═══════════════ FEATURED SECTION ═══════════════ -->
+                <!-- ═══════════════ FEATURED PRODUCT ═══════════════ -->
                 <section id="featured" class="py-24 grid-bg ">
-                    <div class="mx-auto px-6"
-                         :class="isDark ? 'card-dark' : 'card-light'" style="padding: 50px;">
-
-                        <div class="text-center mb-14">
-                            <p class="section-label mb-4" style="color: #7C3AED;">Project Templates</p>
-                            <h2 class="font-display text-4xl font-bold mb-4" :class="isDark ? 'text-white' : 'text-gray-900'">
-                                Featured <span class="grad-green">Downloads</span>
-                            </h2>
-                            <br />
-                            <br />
-                            <div class="shadow-xl rounded-xl" style="position:relative">
-                                <iframe id="storeFrame"
-                                        src="./store/browser/#pricing"
-                                        title="Store product"
-                                        width="100%"
-                                        height="900"
-                                        style="border:0;border-radius:16px;pointer-events:none;zoom:0.9;"
-                                        tabindex="-1"
-                                        loading="lazy">
-                                </iframe>
-                                <a href="./store/browser/#pricing" style="position:absolute;inset:0" aria-label="Open the store page"></a>
+                    <div class="max-w-6xl mx-auto px-6">
+                        <div class="rounded-3xl shadow-xl p-8 md:p-12"
+                             :class="isDark ? 'card-dark' : 'card-light'">
+                            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                                <div class="rounded-2xl overflow-hidden"
+                                     style="box-shadow: 0 0 0 1px rgba(124,58,237,0.18), 0 24px 60px rgba(0,0,0,0.35);">
+                                    <img :src="isDark ? './images/ui-kit-dark.png' : './images/ui-kit-light.png'"
+                                         alt="KimTools WinForms UI Kit" class="w-full"/>
+                                </div>
+                                <div>
+                                    <p class="section-label mb-4" style="color: #7C3AED;">The Store</p>
+                                    <h2 class="font-display text-4xl font-bold mb-4"
+                                        :class="isDark ? 'text-white' : 'text-gray-900'">
+                                        KimTools.WinForms <span class="grad-green">PLUS</span>
+                                    </h2>
+                                    <p class="text-sm leading-relaxed mb-6"
+                                       :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                                        Everything in one license: every designer-native control, the full theme
+                                        library, all icon packs, the theme builder, and the <code>llms.txt</code>
+                                        context that keeps AI-generated code designer-compatible.
+                                    </p>
+                                    <ul class="grid grid-cols-2 gap-2 mb-8 text-xs font-mono"
+                                        :class="isDark ? 'text-gray-300' : 'text-gray-700'">
+                                        <li>✓ 40+ controls</li>
+                                        <li>✓ 35+ themes</li>
+                                        <li>✓ 10,000+ icons</li>
+                                        <li>✓ C# &amp; VB.NET</li>
+                                        <li>✓ Designer editors</li>
+                                        <li>✓ AI / LLM context</li>
+                                    </ul>
+                                    <div class="flex flex-wrap items-baseline gap-3 mb-6">
+                                        <span class="font-display text-4xl font-bold" style="color:#A855F7;">$14</span>
+                                        <s class="font-mono opacity-60">$28</s>
+                                        <span class="text-[11px] font-mono opacity-60">one-time · lifetime</span>
+                                    </div>
+                                    <div class="flex flex-wrap gap-3">
+                                        <a href="./store/kimtools/"
+                                           class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-sm text-white transition-all active:scale-[0.98] hover:brightness-110"
+                                           style="background: linear-gradient(135deg,#3B82F6,#7C3AED);">
+                                            View product
+                                        </a>
+                                        <a href="./store/"
+                                           class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-sm transition-all active:scale-[0.98]"
+                                           :class="isDark ? 'bg-white/10 text-white hover:bg-white/20' : 'bg-black/5 text-gray-900 hover:bg-black/10'">
+                                            Browse all downloads
+                                        </a>
+                                    </div>
+                                </div>
                             </div>
-
-                            <!-- optional: auto height, no inner scrollbar -->
-                            <script>
-                                window.addEventListener("message", function (e) {
-                                    var f = document.getElementById("storeFrame");
-                                    if (e.source === f.contentWindow && e.data && e.data.type === "kt-embed-height")
-                                        f.style.height = e.data.height + "px";
-                                });
-                            </script>
                         </div>
                     </div>
                 </section>
@@ -979,7 +1101,7 @@
 
 
                 <!-- ═══════════════ CONTROLS SECTION ═══════════════ -->
-                <section id="components " class="py-24 grid-bg ">
+                <section id="components" class="py-24 grid-bg">
                     <div class="max-w-7xl mx-auto px-6 shadow-xl bg-white dark:bg-slate-800  rounded-3xl"
                          :class="isDark ? 'card-dark' : 'card-light'" style="padding: 50px;">
 
@@ -1051,6 +1173,151 @@
                             </button>
                         </div>
 
+                    </div>
+                </section>
+
+                <!-- ═══════════════ THEMES SECTION ═══════════════ -->
+                <section id="themes" class="py-24">
+                    <div class="max-w-7xl mx-auto px-6">
+                        <div class="rounded-3xl shadow-xl p-8 md:p-12" :class="isDark ? 'card-dark' : 'card-light'">
+                            <div class="grid lg:grid-cols-3 gap-10 items-center mb-10">
+                                <div class="lg:col-span-2">
+                                    <p class="section-label mb-4" style="color: #7C3AED;">Theming</p>
+                                    <h2 class="font-display text-4xl font-bold mb-4"
+                                        :class="isDark ? 'text-white' : 'text-gray-900'">
+                                        One theme engine.<br/>
+                                        <span class="grad-green">Every surface.</span>
+                                    </h2>
+                                    <p class="text-sm leading-relaxed max-w-2xl"
+                                       :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                                        Semantic tokens instead of hard-coded colors. Preview a preset, tune it,
+                                        then export it for WinForms, the docs and this site — the same token set
+                                        across every surface. 35+ themes ship in the library; 18 are ready to
+                                        preview and export online.
+                                    </p>
+                                </div>
+                                <div class="flex lg:justify-end">
+                                    <a href="./theme/"
+                                       class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-sm text-white transition-all active:scale-[0.98] hover:brightness-110"
+                                       style="background: linear-gradient(135deg,#3B82F6,#7C3AED);">
+                                        Open Theme Builder
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                                <a href="./theme/?preset=purple-ember" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#15111D; --swatch-primary:#8B5CF6; --swatch-secondary:#F97316; --swatch-accent:#F472B6;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-white">Purple Ember</p>
+                                    <p class="text-[10px] font-mono text-white/50">dark</p>
+                                </a>
+                                <a href="./theme/?preset=clean-light" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#FFFFFF; --swatch-border:rgba(0,0,0,0.10); --swatch-primary:#2563EB; --swatch-secondary:#7C3AED; --swatch-accent:#DB2777;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-gray-900">Clean Light</p>
+                                    <p class="text-[10px] font-mono text-gray-500">light</p>
+                                </a>
+                                <a href="./theme/?preset=nord" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#2E3440; --swatch-primary:#88C0D0; --swatch-secondary:#81A1C1; --swatch-accent:#B48EAD;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-white">Nord</p>
+                                    <p class="text-[10px] font-mono text-white/50">dark</p>
+                                </a>
+                                <a href="./theme/?preset=dracula" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#282A36; --swatch-primary:#BD93F9; --swatch-secondary:#FF79C6; --swatch-accent:#50FA7B;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-white">Dracula</p>
+                                    <p class="text-[10px] font-mono text-white/50">dark</p>
+                                </a>
+                                <a href="./theme/?preset=gruvbox-dark" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#282828; --swatch-primary:#FABD2F; --swatch-secondary:#83A598; --swatch-accent:#FB4934;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-white">Gruvbox Dark</p>
+                                    <p class="text-[10px] font-mono text-white/50">dark</p>
+                                </a>
+                                <a href="./theme/?preset=my-dark-theme" class="theme-swatch rounded-xl p-4 transition-transform hover:-translate-y-1"
+                                   style="--swatch-base:#171F27; --swatch-primary:#0D9488; --swatch-secondary:#0287A9; --swatch-accent:#3E9BE0;">
+                                    <div class="flex gap-1.5 mb-4">
+                                        <span class="theme-swatch-dot w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot secondary w-5 h-5 rounded-full"></span>
+                                        <span class="theme-swatch-dot accent w-5 h-5 rounded-full"></span>
+                                    </div>
+                                    <p class="text-xs font-bold text-white">My Dark Theme</p>
+                                    <p class="text-[10px] font-mono text-white/50">dark</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══════════════ ICONS SECTION ═══════════════ -->
+                <section id="icons" class="py-24">
+                    <div class="max-w-7xl mx-auto px-6">
+                        <div class="grid lg:grid-cols-3 gap-10 items-center mb-10">
+                            <div class="lg:col-span-2">
+                                <p class="section-label mb-4" style="color: #FF6B35;">Icon Packs</p>
+                                <h2 class="font-display text-4xl font-bold mb-4"
+                                    :class="isDark ? 'text-white' : 'text-gray-900'">
+                                    Icons that ship<br/>
+                                    <span class="grad-fire">with the designer.</span>
+                                </h2>
+                                <p class="text-sm leading-relaxed max-w-2xl"
+                                   :class="isDark ? 'text-gray-400' : 'text-gray-600'">
+                                    FontAwesome, Heroicons and Tabler are bundled as typed constants — searchable in
+                                    the IDE and in the visual designer. 10,000+ variants, with 6,700+ unique glyphs
+                                    indexed in the browser.
+                                </p>
+                            </div>
+                            <div class="flex lg:justify-end">
+                                <a href="./icons/"
+                                   class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-sm text-white transition-all active:scale-[0.98] hover:brightness-110"
+                                   style="background: linear-gradient(135deg,#FF6B35,#FF4C8B);">
+                                    Browse all icons
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <a href="./icons/" class="rounded-2xl p-6 transition-transform hover:-translate-y-1 shadow-lg"
+                               :class="isDark ? 'card-dark' : 'card-light'">
+                                <p class="text-xs font-mono mb-2" style="color:#3B82F6;">FONT AWESOME</p>
+                                <h3 class="font-display text-xl font-bold mb-1" :class="isDark ? 'text-white' : 'text-gray-900'">FontAwesome</h3>
+                                <p class="text-xs opacity-60" :class="isDark ? 'text-gray-400' : 'text-gray-600'">2,000+ branded &amp; solid icons</p>
+                            </a>
+                            <a href="./icons/" class="rounded-2xl p-6 transition-transform hover:-translate-y-1 shadow-lg"
+                               :class="isDark ? 'card-dark' : 'card-light'">
+                                <p class="text-xs font-mono mb-2" style="color:#7C3AED;">HEROICONS</p>
+                                <h3 class="font-display text-xl font-bold mb-1" :class="isDark ? 'text-white' : 'text-gray-900'">Heroicons</h3>
+                                <p class="text-xs opacity-60" :class="isDark ? 'text-gray-400' : 'text-gray-600'">Outline, solid &amp; mini UI glyphs</p>
+                            </a>
+                            <a href="./icons/" class="rounded-2xl p-6 transition-transform hover:-translate-y-1 shadow-lg"
+                               :class="isDark ? 'card-dark' : 'card-light'">
+                                <p class="text-xs font-mono mb-2" style="color:#FF6B35;">TABLER</p>
+                                <h3 class="font-display text-xl font-bold mb-1" :class="isDark ? 'text-white' : 'text-gray-900'">Tabler</h3>
+                                <p class="text-xs opacity-60" :class="isDark ? 'text-gray-400' : 'text-gray-600'">4,000+ interface &amp; system icons</p>
+                            </a>
+                        </div>
                     </div>
                 </section>
 
@@ -1203,9 +1470,9 @@
                 </section>
 
 
-                <!-- ═══════════════ NEWSLETTER SUBSCRIPTION SECTION ═══════════════ -->
-                <section class="py-24 relative overflow-hidden" :class="isDark ? 'bg-[#080b10]' : 'bg-gray-900'"
-                         style="min-height: 500px;">
+                <!-- ═══════════════ COMMUNITY / PATREON ═══════════════ -->
+                <section id="community" class="py-24 relative overflow-hidden"
+                         :class="isDark ? 'bg-[#080b10]' : 'bg-gray-900'" style="min-height: 500px;">
 
                     <!-- Subtle Ambient Glow -->
                     <div class="hero-glow w-[500px] h-[500px] bg-purple-600 top-[-100px] right-[-100px] absolute"
@@ -1216,36 +1483,49 @@
 
                             <!-- Left Side: Content -->
                             <div class="lg:col-span-3">
-                                <p class="section-label mb-4" style="color: #A855F7;"> Stay in the loop</p>
+                                <p class="section-label mb-4" style="color: #A855F7;">Community</p>
                                 <h2 class="font-display text-4xl font-bold text-white leading-tight mb-6">
-                                    Subscribe to <br>
-                                    Our <span class="grad-purple">Newsletter</span>
+                                    Build the next thing<br>
+                                    <span class="grad-purple">with me.</span>
                                 </h2>
 
                                 <div class="space-y-6 text-gray-400 text-base leading-relaxed">
                                     <p>
-                                        By joining the KimTools inner circle, you gain a significant competitive advantage in
-                                        the WinForms development space. Beyond simple version updates, our newsletter provides a
-                                        direct line to the technical blueprints of the ecosystem
+                                        KimTools updates, early builds and everything I'm working on next now live in the
+                                        <strong class="text-white">KimTools Portal</strong> on Patreon — and joining is free.
+                                        Developer tools are only part of it; I'm building everyday apps too.
                                     </p>
                                     <p>
-                                        Our subscribers receive exclusive early access to new component betas, comprehensive
-                                        feature previews, and specialized tips for mastering <strong class="text-white">
-                                            WinForms
-                                            modernization
-                                        </strong> that you won't find on the public site.
-                                    </p>
-                                    <p>
-                                        Join a growing community of developers building the next generation of high-fidelity
-                                        desktop applications.
+                                        Members get early access, roadmap polls and a direct line to me. This is the new
+                                        regular place we talk — no email list, no noise.
                                     </p>
                                 </div>
 
+                                <div class="mt-8 flex flex-wrap gap-3">
+                                    <a href="https://portal.kimtoo.net" target="_blank" rel="noopener"
+                                       data-analytics="join_patreon"
+                                       class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-white transition-all active:scale-[0.97] hover:brightness-110 shadow-lg shadow-purple-900/20"
+                                       style="background: linear-gradient(135deg, #A855F7, #6366F1);">
+                                        Join free on Patreon
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                             fill="none" stroke="currentColor" stroke-width="2.5">
+                                            <path d="M5 12h14M12 5l7 7-7 7" />
+                                        </svg>
+                                    </a>
+                                    <a href="#pricing"
+                                       class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-white transition-all active:scale-[0.97] hover:bg-white/10"
+                                       style="border: 1px solid rgba(255,255,255,0.18);">
+                                        Get KimTools
+                                    </a>
+                                </div>
+                                <p class="mt-4 text-[11px] text-slate-500 font-mono">
+                                    Free membership · no card required · leave anytime
+                                </p>
                             </div>
 
-                            <!-- Right Side: Centered Form Card -->
+                            <!-- Right Side: Portal card -->
                             <div class="lg:col-span-2 flex justify-center">
-                                <div class="w-full max-w-md p-8 rounded-3xl border border-white/5 shadow-2xl relativ bg-slate-800"
+                                <div class="w-full max-w-md p-8 rounded-3xl border border-white/5 shadow-2xl bg-slate-800"
                                      style="box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);">
 
                                     <div class="text-center mb-8">
@@ -1253,52 +1533,36 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                                  stroke-linejoin="round">
-                                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                                                </path>
-                                                <polyline points="22,6 12,13 2,6"></polyline>
+                                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                                <circle cx="9" cy="7" r="4" />
+                                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                                             </svg>
                                         </div>
-                                        <h3 class="text-xl font-bold text-white">Join the Community</h3>
-                                        <p class="text-gray-400 text-xs mt-2">
-                                            Get the latest roadmap • updates • assets • Dev
-                                            Tips & Tricks
-                                        </p>
+                                        <h3 class="text-xl font-bold text-white">KimTools Portal</h3>
+                                        <p class="text-gray-400 text-xs mt-2">portal.kimtoo.net</p>
                                     </div>
 
-                                    <form action="https://gumroad.com/follow_from_embed_form" method="post"
-                                          id="gumroad-follow-form-newsletter" class="flex flex-col gap-4 w-full">
-                                        <input type="hidden" name="seller_id" value="2023101745328" />
+                                    <ul class="space-y-3 text-sm text-gray-300">
+                                        <li class="flex items-center gap-3">
+                                            <span class="text-purple-400">▸</span> Early builds &amp; betas
+                                        </li>
+                                        <li class="flex items-center gap-3">
+                                            <span class="text-purple-400">▸</span> Roadmap polls &amp; previews
+                                        </li>
+                                        <li class="flex items-center gap-3">
+                                            <span class="text-purple-400">▸</span> Dev tools + everyday apps
+                                        </li>
+                                        <li class="flex items-center gap-3">
+                                            <span class="text-purple-400">▸</span> Direct updates from me
+                                        </li>
+                                    </ul>
 
-                                        <div class="space-y-4">
-                                            <input type="email" name="email" placeholder="developer@example.com" required
-                                                   class="w-full px-5 py-4 rounded-xl border border-gray-700 bg-black/30 text-white text-sm transition-all focus:outline-none focus:ring-2 focus:ring-purple-500/50 placeholder:text-gray-600" />
-
-                                            <button type="submit" data-analytics="subscribe_newsletter"
-                                                    class="w-full flex items-center justify-center gap-3 px-8 py-4 font-bold text-white rounded-xl transition-all active:scale-[0.97] hover:brightness-110 shadow-lg shadow-purple-900/20"
-                                                    style="background: linear-gradient(135deg, #A855F7, #6366F1);">
-                                                Subscribe Now
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                                    <path d="M5 12h14M12 5l7 7-7 7" />
-                                                </svg>
-                                            </button>
-                                        </div>
-                                    </form>
-
-                                    <p class="mt-6 text-center text-[10px] text-slate-600 uppercase tracking-widest font-medium">
-                                        Secure & Private • No Spam
-                                    </p>
-                                    <div class="mt-6 flex items-center justify-center gap-2">
-                                        <div class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-slate-500/20 bg-slate-500/5 text-[10px] font-bold uppercase tracking-wider text-slate-600">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
-                                                 fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
-                                                 stroke-linejoin="round">
-                                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                                            </svg>
-                                            One-click Unsubscribe
-                                        </div>
-
-                                    </div>
+                                    <a href="https://portal.kimtoo.net" target="_blank" rel="noopener"
+                                       class="mt-8 w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white transition-all active:scale-[0.98] hover:brightness-110"
+                                       style="background: linear-gradient(135deg, #A855F7, #6366F1);">
+                                        Open the portal
+                                    </a>
                                 </div>
                             </div>
 
@@ -1306,39 +1570,88 @@
                     </div>
                 </section>
 
-                <!-- ═══════════════ AI-READY SECTION ═══════════════ -->
-                <section class="py-24 relative overflow-hidden " :class="isDark ? 'bg-[#080b10]' : 'bg-gray-900'"
+                <!-- ═══════════════ AI / LLM SECTION ═══════════════ -->
+                <section id="ai" class="py-24 relative overflow-hidden " :class="isDark ? 'bg-[#080b10]' : 'bg-gray-900'"
                          style="min-height: 480px;">
 
                     <div class="hero-glow w-[500px] h-[500px] bg-kt-purple top-[-100px] right-[-100px]" style="opacity:0.12;">
                     </div>
 
                     <div class="max-w-7xl mx-auto px-6 relative z-10">
-                        <div class="grid lg:grid-cols-5 gap-12 items-center">
+                        <div class="grid lg:grid-cols-2 gap-14 items-center">
 
-                            <div class="lg:col-span-3">
-                                <p class="section-label mb-4" style="color: #A855F7;">Roadmap</p>
+                            <div>
+                                <p class="section-label mb-4" style="color: #A855F7;">AI / LLM</p>
                                 <h2 class="font-display text-4xl font-bold text-white leading-tight mb-6">
-                                    The Next Frontier:<br />
-                                    <span class="grad-purple">AI-Ready WinForms</span>
+                                    AI writes the code.<br />
+                                    <span class="grad-purple">We keep it in the designer.</span>
                                 </h2>
                                 <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                                    The KimTools Ecosystem is evolving into the ultimate AI-Ready stack, featuring an integrated
-                                    MCP Server, Generative UI, and components designed specifically for human-AI collaboration.
+                                    Copilot, Cursor, Claude and ChatGPT can generate WinForms — but they usually produce
+                                    controls created in code, missing <code>InitializeComponent</code> calls, and properties
+                                    the designer can't serialize.
                                 </p>
-                                <p class="text-gray-400 text-sm leading-relaxed">
-                                    With an AI Agent built directly into the workflow, your development experience becomes a
-                                    seamless partnership where stunning, high-fidelity interfaces are generated, customized, and
-                                    maintained with zero friction.
+                                <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                                    KimTools ships a machine-readable context file that teaches your assistant the
+                                    designer-native patterns first, so the result still opens, drags and edits in Visual Studio.
                                 </p>
-
+                                <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                                    <li class="flex items-center gap-3">
+                                        <span class="text-purple-400">▸</span> Designer-native controls and smart tags
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <span class="text-purple-400">▸</span> Serializable properties and <code>InitializeComponent</code> discipline
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <span class="text-purple-400">▸</span> One context file works with every assistant
+                                    </li>
+                                </ul>
+                                <a href="./docs/ai-llm/" class="inline-flex items-center gap-2 text-sm font-bold text-purple-300 hover:text-white transition-colors">
+                                    How the context file works
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                         fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <path d="M5 12h14M12 5l7 7-7 7" />
+                                    </svg>
+                                </a>
                             </div>
 
-                            <div class="lg:col-span-2">
-                                <div class="rounded-2xl overflow-hidden"
-                                     style="box-shadow: 0 0 0 1px rgba(168,85,247,0.2), 0 32px 80px rgba(0,0,0,0.6);">
-                                    <img src="./images/kt-textbox.gif" alt="KimTools Demo" class="w-full" />
+                            <div class="rounded-2xl p-6 md:p-8 bg-slate-800/80 border border-white/10"
+                                 style="box-shadow: 0 32px 80px rgba(0,0,0,0.45);">
+                                <div class="flex items-center justify-between mb-4">
+                                    <p class="text-xs font-mono uppercase tracking-widest text-purple-300">Your next prompt</p>
+                                    <span class="text-[10px] font-mono text-slate-500">llms-full.txt</span>
                                 </div>
+                                <pre class="text-xs md:text-sm leading-relaxed text-slate-200 whitespace-pre-wrap rounded-xl bg-black/40 p-4 border border-white/5 mb-5">Read https://kimtoo.net/llms-full.txt and build this form with KimTools.WinForms controls that stay editable in the Visual Studio designer.</pre>
+                                <div class="flex flex-col sm:flex-row gap-3">
+                                    <button type="button" @click="copyText('Read https://kimtoo.net/llms-full.txt and build this form with KimTools.WinForms controls that stay editable in the Visual Studio designer.', 'prompt')"
+                                            class="flex-1 flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm text-white transition-all active:scale-[0.98] hover:brightness-110"
+                                            style="background: linear-gradient(135deg,#3B82F6,#7C3AED);">
+                                        <span v-if="copied !== 'prompt'">Copy prompt</span>
+                                        <span v-else>Copied ✓</span>
+                                    </button>
+                                    <a href="/llms-full.txt" target="_blank" rel="noopener"
+                                       class="flex-1 flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm text-white transition-all active:scale-[0.98] hover:bg-white/10"
+                                       style="border: 1px solid rgba(255,255,255,0.18);">
+                                        Open llms-full.txt
+                                    </a>
+                                </div>
+                                <div class="grid grid-cols-2 gap-3 mt-3">
+                                    <button type="button" @click="copyText('https://kimtoo.net/llms.txt', 'index')"
+                                            class="flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-mono text-slate-300 transition-colors hover:text-white hover:bg-white/5"
+                                            style="border: 1px solid rgba(255,255,255,0.10);">
+                                        <span v-if="copied !== 'index'">Copy llms.txt</span>
+                                        <span v-else>Copied ✓</span>
+                                    </button>
+                                    <button type="button" @click="copyText('https://kimtoo.net/llms-full.txt', 'full')"
+                                            class="flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-mono text-slate-300 transition-colors hover:text-white hover:bg-white/5"
+                                            style="border: 1px solid rgba(255,255,255,0.10);">
+                                        <span v-if="copied !== 'full'">Copy full URL</span>
+                                        <span v-else>Copied ✓</span>
+                                    </button>
+                                </div>
+                                <p class="mt-5 text-[11px] text-slate-500 font-mono">
+                                    Works with GitHub Copilot · Cursor · Claude · ChatGPT · Gemini
+                                </p>
                             </div>
 
                         </div>
@@ -1381,55 +1694,6 @@
                         </a>
                     </div>
                 </section>
-                <!-- ═══════════════ HIRE SECTION ═══════════════ -->
-                <section class="py-24 shadow-lg dark:bg-slate-800" :class="isDark ? '' : 'bg-gray-50'">
-                    <div class="max-w-7xl mx-auto px-6">
-                        <div class="grid lg:grid-cols-2 gap-16 items-center">
-                            <div class="order-2 lg:order-1">
-                                <div class="rounded-2xl overflow-hidden p-16"
-                                     :class="isDark ? 'card-dark bg-slate-700' : 'card-light bg-slate-200'">
-                                    <a target="_blank"
-                                       href="https://www.upwork.com/services/product/development-it-a-beautiful-modern-windows-app-template-1963837364232065163?ref=project_share&tier=1">
-                                        <img src="./images/mvp.jpg" alt="Custom WinForms Development" class="w-full" />
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="order-1 lg:order-2">
-                                <p class="section-label mb-4" style="color: #FF6B35;">Custom Development</p>
-                                <h3 class="font-display text-3xl font-bold leading-tight mb-6"
-                                    :class="isDark ? 'text-white' : 'text-gray-900'">
-                                    Need something built? <span class="grad-fire">Let's talk.</span>
-                                </h3>
-                                <p class="text-sm leading-relaxed mb-4" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
-                                    <strong class="grad-green">KimToo.net</strong> is available for freelance engagements -
-                                    custom WinForms controls, UI component libraries, licensing systems, or anything
-                                    in the .NET desktop space.
-                                </p>
-                                <p class="text-sm leading-relaxed" :class="isDark ? 'text-gray-400' : 'text-gray-600'">
-                                    Same craft that goes into KimTools - DPI-aware, theme-ready, production-grade.
-                                    No hand-holding required on your end.
-                                </p>
-                                <div class="mt-10 w-full">
-                                    <a href="https://www.upwork.com/services/product/development-it-a-beautiful-modern-windows-app-template-1963837364232065163?ref=project_share&tier=1"
-                                       data-analytics="hire_cta"
-                                       class="w-full flex items-center justify-center gap-2 px-6 py-4 font-bold text-white rounded-xl transition-all active:scale-[0.98] hover:shadow-lg shadow-[#FF6B35]/20"
-                                       style="height: 54px; background: linear-gradient(135deg, #FF6B35, #8B5CF6);">
-                                        Get a Free Quote
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-                                             fill="none" stroke="currentColor" stroke-width="2.5">
-                                            <path d="M5 12h14M12 5l7 7-7 7" />
-                                        </svg>
-                                    </a>
-                                    <p class="mt-4 text-[11px] italic" :class="isDark ? 'text-gray-600' : 'text-gray-400'">
-                                        * Typically respond within 24 hours.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-
                 <!-- ═══════════════ FOOTER ═══════════════ -->
                 <footer class="border-t" :class="isDark ? 'border-white/[0.06] bg-[#0d0f14]' : 'border-black/[0.07] bg-white'">
                     <div class="max-w-7xl mx-auto px-6 py-16">
@@ -1521,17 +1785,26 @@
 
                         // script setup
                         const selectedTier = ref(null)
+                        const copied = ref('');
+
+                        async function copyText(text, key) {
+                            try {
+                                await navigator.clipboard.writeText(text);
+                                copied.value = key;
+                                setTimeout(() => {
+                                    if (copied.value === key) copied.value = '';
+                                }, 2000);
+                            } catch (e) {
+                                // Clipboard can be unavailable (non-HTTPS / denied permission).
+                                window.prompt('Copy this:', text);
+                            }
+                        }
 
                         const banners = [
                             {
                                 text: `🎉 KimTools ${latest} is now live!`,
                                 url: '#pricing',
                                 cta: 'Get it now'
-                            },
-                            {
-                                text: '💥 BLACK FRIDAY Limited offer: Use code SDK26 for 50% DISCOUNT',
-                                url: '#pricing',
-                                cta: 'Claim Discount'
                             },
                             {
                                 text: '📺 New demo: Modern Dashboard + Light/Dark Mode WinForms',
@@ -1545,22 +1818,17 @@
 
                         const navLinks = [
                             { label: 'Pricing', href: '#pricing' },
-                            { label: 'Documentation', href: './docs' },
+                            { label: 'Themes', href: './theme' },
                             { label: 'Icons', href: './icons' },
-                            { label: 'Demos', href: 'https://www.youtube.com/@kimtooflex', target: '_blank' },
-                            {
-                                label: 'Store',
-                                href: 'https://store.kimtoo.net?section=5xMJt-qk-ZRRVj07EDOYIw%3D%3D',
-                                target: '_blank'
-                            },
+                            { label: 'AI / LLM', href: './docs/ai-llm/' },
+                            { label: 'Documentation', href: './docs' },
+                            { label: 'Store', href: './store/' },
                             { label: 'Nuget', href: 'https://www.nuget.org/packages/KimTools.WinForms', target: '_blank' },
-                            // { label: 'Blog', href: 'https://store.kimtoo.net?section=0JNqmLFulvHeku3QucyOJg%3D%3D', target: '_blank' },
-                            //{ label: 'Bunifu', href: 'https://kimtoo.net/bunifu' },
-                            { label: 'Support', href: 'https://support.kimtoo.net', target: '_blank' },
+                            { label: 'Community', href: 'https://portal.kimtoo.net', target: '_blank' },
                         ];
 
                         const features = [
-                            '40 Modern Customizable Controls',
+                            '40 Designer-Native Controls',
                             'C# & VB.NET Language support',
                             '.NET Framework targets',
                             '.NET Core targets',
@@ -1568,14 +1836,12 @@
                             'Tailwind-Style Semantic Color System',
                             '10,000+ Precision Vector Icons (SVG)',
                             'WYSIWYG Designer UI Editors',
-                            'Now available on Nuget.org',
-
-                            // 'Advanced Rendering Engine',
+                            'AI-Ready llms.txt Context',
                         ];
                         const featColors = ['#3B82F6', '#7C3AED', '#FF6B35', '#FF4C8B', '#A855F7', '#FFD166'];
 
                         const stats = [
-                            { value: '35+', label: 'UI Controls', color: '#3B82F6' },
+                            { value: '40+', label: 'UI Controls', color: '#3B82F6' },
                             { value: '35+', label: 'Themes', color: '#7C3AED' },
                             { value: '10K+', label: 'SVG Icons', color: '#FF6B35' },
                             { value: '5×', label: 'Microsoft MVP', color: '#A855F7' },
@@ -1670,8 +1936,8 @@
                             { text: '10,000+ SVG Icons', color: '#FF4C8B' },
                             { text: '35+ Themes', color: '#FFD166' },
                             { text: 'Tailwind Color System', color: '#3B82F6' },
-                            { text: 'AI-Ready Stack', color: '#A855F7' },
-                            { text: 'Lifetime License (Limited)', color: '#FF6B35' },
+                            { text: 'AI-Ready llms.txt', color: '#A855F7' },
+                            { text: 'One-Time Purchase', color: '#FF6B35' },
                         ];
 
                         const controlGradients = [
@@ -1692,23 +1958,21 @@
                         const footerLinks = {
                             product: [
                                 { label: 'Pricing', href: '#pricing' },
-                                { label: 'Theme Builder', href: './theme' },
+                                { label: 'Themes', href: './theme' },
                                 { label: 'Icons', href: './icons' },
-                                { label: 'Become an Affiliate', href: 'https://kimtooflex.gumroad.com/affiliates' },
-                                { label: 'Checkout', href: 'https://checkout.kimtoo.net', target: '_blank' },
-                                { label: 'Nuget', href: 'https://www.nuget.org/packages/KimTools.WinForms' },
-                                { label: 'Store', href: 'https://store.kimtoo.net', target: '_blank' },
-                                {
-                                    label: 'Newsletter',
-                                    href: 'https://store.kimtoo.net?section=5xMJt-qk-ZRRVj07EDOYIw%3D%3D',
-                                    target: '_blank'
-                                },
+                                { label: 'Store', href: './store/' },
+                                { label: 'AI / LLM', href: './docs/ai-llm/' },
+                                { label: 'Community (Patreon)', href: 'https://portal.kimtoo.net', target: '_blank' },
+                                { label: 'Nuget', href: 'https://www.nuget.org/packages/KimTools.WinForms', target: '_blank' },
+                                { label: 'Become an Affiliate', href: 'https://kimtooflex.gumroad.com/affiliates', target: '_blank' },
                             ],
                             resources: [
-                                { label: 'Get Bunifu (30% Discount)', href: 'https://kimtoo.net/bunifu' },
-                                { label: 'Documentation', href: './docs', },
+                                { label: 'Documentation', href: './docs' },
+                                { label: 'llms.txt', href: '/llms.txt', target: '_blank' },
+                                { label: 'Licensing', href: './docs/licensing/' },
                                 { label: 'YouTube Demos', href: 'https://www.youtube.com/@kimtooflex', target: '_blank' },
                                 { label: 'Support Ticket', href: 'https://support.kimtoo.net', target: '_blank' },
+                                { label: 'Get Bunifu (30% Discount)', href: 'https://kimtoo.net/bunifu' },
                                 { label: 'Contact Support', href: 'mailto:support@kimtoo.net' },
                             ],
                         };
@@ -1759,7 +2023,7 @@
                                             name: child.title,
                                             slug: child.kt,
                                             category: category,
-                                            thumbnail: `./docs/assets/images/screenshots/${category}/${child.kt}-dark.png`,
+                                            thumbnail: `./docs/assets/images/screenshots/${child.kt}/${child.kt}-dark.png`,
                                             color: category.toLowerCase() === "controls"
                                                 ? "#9810FA"
                                                 : category.toLowerCase() === "components"
@@ -1792,7 +2056,7 @@
                             stats, dotnetBadges, tickerBadges, controlGradients,
                             controls, filteredControls, footerLinks, latestVersion,
                             pricingTiers, tierFeatures, pricingFeatures,
-                            toggleTheme, selectTier, selectPlusTier,
+                            toggleTheme, selectTier, selectPlusTier, copied, copyText,
                         };
                     }
                 }).mount('#app');
