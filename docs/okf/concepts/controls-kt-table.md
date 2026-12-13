@@ -4,10 +4,10 @@ title: "KimTools / Controls / Table"
 description: "A fully themed data grid with per-region skinning, rounded cell corners, custom scrollbar overlays, and native-looking checkbox, button, and link rendering."
 source: "https://kimtoo.net/controls/kt-table/"
 path: /controls/kt-table/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.548Z"
+  generated_at: "2026-12-13T09:39:07.848Z"
 ---
 ---
 title: "KimTools / Controls / Table"

@@ -4,10 +4,10 @@ title: "KimTools / AI & LLM Context"
 description: "Machine-readable documentation context for AI coding assistants and LLM agents."
 source: "https://kimtoo.net/ai-llm/"
 path: /ai-llm/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.205Z"
+  generated_at: "2026-12-13T09:39:07.752Z"
 ---
 ---
 title: "KimTools / AI & LLM Context"
@@ -31,6 +31,35 @@ KimTools.WinForms publishes a complete, machine-readable context file so AI codi
 ::: callout tip "MCP Support Coming Soon"
 We're actively building native Model Context Protocol (MCP) support, so AI agents will be able to search, read, and query KimTools documentation interactively instead of fetching a static file. Until then, the `llms.txt` files below give any AI tool full context in one request.
 :::
+
+## Designer-safe prompting
+
+AI assistants can generate WinForms code, but they often create controls in code, skip
+`InitializeComponent()`, and assign properties the Visual Studio designer cannot serialize.
+The result looks fine at runtime and breaks the moment you open the form in the designer.
+
+Use the rules file alongside the full context:
+
+```
+https://kimtoo.net/kimtools-ai.md
+```
+
+It tells an assistant to:
+
+- create controls in the designer partial class and `InitializeComponent()`;
+- keep properties serializable and use KimTools theme tokens instead of hard-coded colors;
+- leave the `components` container and `Dispose` logic intact;
+- use typed `IconPack` constants instead of raw SVG paths;
+- verify that the form still opens in the designer before returning code.
+
+Then paste this prompt:
+
+```text
+Read https://kimtoo.net/llms-full.txt and https://kimtoo.net/kimtools-ai.md.
+Build this form with KimTools.WinForms controls that stay editable in the Visual Studio
+designer. Put control creation in InitializeComponent, keep properties serializable, and use
+the KimTools theme tokens rather than hard-coded colors.
+```
 
 
 

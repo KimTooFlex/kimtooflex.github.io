@@ -1,4 +1,4 @@
----
+﻿---
 title: "KimTools / FAQ"
 description: "Frequently asked questions about KimTools.WinForms."
 layout: "full"
@@ -139,7 +139,7 @@ Yes.
 
 Professional dashboards, UI kits, starter projects, and application templates are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
  
@@ -326,7 +326,7 @@ Providing complete information helps diagnose issues more quickly.
 
 Professional dashboards, templates, starter projects, and UI kits are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
 

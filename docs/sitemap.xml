@@ -1,197 +1,197 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kimtoo.net/ai-llm/</loc>
+    <loc>https://kimtoo.net/docs/ai-llm/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/components/kt-pop-over/</loc>
+    <loc>https://kimtoo.net/docs/components/kt-pop-over/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/components/kt-toasts/</loc>
+    <loc>https://kimtoo.net/docs/components/kt-toasts/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/components/kt-tooltips/</loc>
+    <loc>https://kimtoo.net/docs/components/kt-tooltips/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-button/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-button/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-check-box/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-check-box/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-check-button/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-check-button/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-date/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-date/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-divider/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-divider/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-label/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-label/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-menu/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-menu/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-pages/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-pages/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-panel/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-panel/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-picture-box/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-picture-box/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-pop-over/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-pop-over/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-progress-gauge/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-progress-gauge/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-progress-radial/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-progress-radial/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-progress/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-progress/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-radio-box/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-radio-box/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-radio-button/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-radio-button/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-rating/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-rating/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-select/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-select/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-shapes/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-shapes/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-slider-vert/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-slider-vert/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-slider/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-slider/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-spinner/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-spinner/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-svg-canvas/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-svg-canvas/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-switch/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-switch/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-table/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-table/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-text-box/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-text-box/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/controls/kt-window/</loc>
+    <loc>https://kimtoo.net/docs/controls/kt-window/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/faq/</loc>
+    <loc>https://kimtoo.net/docs/faq/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/</loc>
+    <loc>https://kimtoo.net/docs/</loc>
     <changefreq>weekly</changefreq>
     <priority>1</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/licensing/</loc>
+    <loc>https://kimtoo.net/docs/licensing/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/requirements/</loc>
+    <loc>https://kimtoo.net/docs/requirements/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/templates/</loc>
+    <loc>https://kimtoo.net/docs/templates/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/utilities/kt-brush/</loc>
+    <loc>https://kimtoo.net/docs/utilities/kt-brush/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/utilities/kt-color/</loc>
+    <loc>https://kimtoo.net/docs/utilities/kt-color/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kimtoo.net/utilities/kt-themes/</loc>
+    <loc>https://kimtoo.net/docs/utilities/kt-themes/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

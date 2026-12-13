@@ -4,10 +4,10 @@ title: "KimTools / Controls / Switch"
 description: "A smooth, highly customizable toggle switch control for Modern WinForms supporting custom state styling and animations."
 source: "https://kimtoo.net/controls/kt-switch/"
 path: /controls/kt-switch/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.544Z"
+  generated_at: "2026-12-13T09:39:07.846Z"
 ---
 ---
 title: "KimTools / Controls / Switch"

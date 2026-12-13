@@ -1,0 +1,145 @@
+﻿{
+  "free": false,
+  "cta": "Get KimTools",
+  "download": { "url": "", "label": "Download" },
+  "intro": [
+    "One-time purchase, lifetime license. Unlimited projects and activations, royalty free. Every plan includes the designer-native controls, the theme engine, the icon packs and the llms.txt AI context. Pick the target that matches your apps, or PLUS for both."
+  ],
+  "plans": {
+    "plus": {
+      "name": "PLUS (All in One)",
+      "short": "PLUS",
+      "badge": "Popular",
+      "tagline": "Full control suite for .NET Framework and .NET Core â€” the complete developer bundle.",
+      "who": "Developers shipping across classic and modern .NET, plus AI-assisted code.",
+      "price": 14,
+      "includes": [
+        ".NET Framework 4.6.2+",
+        ".NET Core 8.0, 9.0, 10",
+        ".NET latest + preview",
+        "Lifetime license",
+        "Unlimited activations",
+        "Royalty free"
+      ],
+      "checkout": [
+        {
+          "provider": "polar",
+          "title": "Checkout with Polar",
+          "description": "Instant license key & NuGet access via Polar overlay.",
+          "logo": "",
+          "color": "blue",
+          "tags": ["Card", "Apple Pay", "Google Pay", "Instant"],
+          "url": "https://buy.polar.sh/polar_cl_OnsNuTwvD0ezuF1ydTLqPFFfKeggFH2QAesui17ln52"
+        },
+        {
+          "provider": "payhip",
+          "title": "Checkout with Payhip",
+          "description": "Pay with PayPal or major credit/debit cards.",
+          "logo": "",
+          "color": "",
+          "tags": ["PayPal", "Card"],
+          "url": "https://payhip.com/buy?s=1&variant_combination%5BiVNGX%5D=1788107902105&qty%5BiVNGX%5D=1&cart_links%5B%5D=iVNGX"
+        },
+        {
+          "provider": "gumroad",
+          "title": "Checkout with Gumroad",
+          "description": "Alternative checkout hosted on Gumroad.",
+          "logo": "",
+          "color": "",
+          "tags": ["Gumroad", "Card"],
+          "url": "https://kimtooflex.gumroad.com/l/kimtools?referrer=https%3A%2F%2Fkimtoo.net&wanted=true&option=iEzCAUtpfn6l3wk4CVfadQ%3D%3D"
+        }
+      ]
+    },
+    "framework": {
+      "name": ".NET Framework",
+      "short": "Framework",
+      "badge": "",
+      "tagline": "Full control suite for .NET Framework.",
+      "who": "Teams maintaining Windows desktop apps on classic .NET.",
+      "price": 8,
+      "includes": [
+        ".NET Framework 4.6.2",
+        ".NET Framework 4.7 - 4.7.2",
+        ".NET Framework 4.8 - 4.8.1",
+        "Lifetime license",
+        "Unlimited activations",
+        "Royalty free"
+      ],
+      "checkout": [
+        {
+          "provider": "polar",
+          "title": "Checkout with Polar",
+          "description": "Instant license key & NuGet access via Polar overlay.",
+          "logo": "",
+          "color": "blue",
+          "tags": ["Card", "Apple Pay", "Google Pay", "Instant"],
+          "url": "https://buy.polar.sh/polar_cl_saf77n0vfTql1dF31HbFYnKbCElIhMp0AuV5K1PAYcK"
+        },
+        {
+          "provider": "payhip",
+          "title": "Checkout with Payhip",
+          "description": "Pay with PayPal or major credit/debit cards.",
+          "logo": "",
+          "color": "",
+          "tags": ["PayPal", "Card"],
+          "url": "https://payhip.com/buy?s=1&variant_combination%5BiVNGX%5D=1788107980141&qty%5BiVNGX%5D=1&cart_links%5B%5D=iVNGX"
+        },
+        {
+          "provider": "gumroad",
+          "title": "Checkout with Gumroad",
+          "description": "Alternative checkout hosted on Gumroad.",
+          "logo": "",
+          "color": "",
+          "tags": ["Gumroad", "Card"],
+          "url": "https://kimtooflex.gumroad.com/l/kimtools?referrer=https%3A%2F%2Fkimtoo.net&wanted=true&option=kZvb1wvedojNu0twPUUhXg%3D%3D"
+        }
+      ]
+    },
+    "core": {
+      "name": ".NET Core",
+      "short": "Core",
+      "badge": "",
+      "tagline": "Full control suite for .NET 8.0, 9.0 and .NET 10.",
+      "who": "Developers building new desktop apps on modern .NET.",
+      "price": 8,
+      "includes": [
+        ".NET 8.0",
+        ".NET 9.0",
+        ".NET 10.0",
+        "Lifetime license",
+        "Unlimited activations",
+        "Royalty free"
+      ],
+      "checkout": [
+        {
+          "provider": "polar",
+          "title": "Checkout with Polar",
+          "description": "Instant license key & NuGet access via Polar overlay.",
+          "logo": "",
+          "color": "blue",
+          "tags": ["Card", "Apple Pay", "Google Pay", "Instant"],
+          "url": "https://buy.polar.sh/polar_cl_SwoQMEH0oGPwvwdW29fBFpEEyKHyZxOSi36se4Q98kI"
+        },
+        {
+          "provider": "payhip",
+          "title": "Checkout with Payhip",
+          "description": "Pay with PayPal or major credit/debit cards.",
+          "logo": "",
+          "color": "",
+          "tags": ["PayPal", "Card"],
+          "url": "https://payhip.com/buy?s=1&variant_combination%5BiVNGX%5D=1788107943104&qty%5BiVNGX%5D=1&cart_links%5B%5D=iVNGX"
+        },
+        {
+          "provider": "gumroad",
+          "title": "Checkout with Gumroad",
+          "description": "Alternative checkout hosted on Gumroad.",
+          "logo": "",
+          "color": "",
+          "tags": ["Gumroad", "Card"],
+          "url": "https://kimtooflex.gumroad.com/l/kimtools?referrer=https%3A%2F%2Fkimtoo.net&wanted=true&option=qX8IwOf2-BDYxK99l8XVhQ%3D%3D"
+        }
+      ]
+    }
+  }
+}

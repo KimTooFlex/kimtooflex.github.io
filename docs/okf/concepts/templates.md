@@ -2,10 +2,10 @@
 type: concept
 source: "https://kimtoo.net/templates/"
 path: /templates/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.608Z"
+  generated_at: "2026-12-13T09:39:07.881Z"
 ---
 ::: grids
 

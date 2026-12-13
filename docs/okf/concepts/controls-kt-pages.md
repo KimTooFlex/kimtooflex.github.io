@@ -4,10 +4,10 @@ title: "KimTools / Controls / Pages"
 description: "An invisible tab-based navigation container for Modern WinForms that provides SPA-style routing, custom page transitions, navigation history, and design-time extenders."
 source: "https://kimtoo.net/controls/kt-pages/"
 path: /controls/kt-pages/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.293Z"
+  generated_at: "2026-12-13T09:39:07.791Z"
 ---
 ---
 title: "KimTools / Controls / Pages"

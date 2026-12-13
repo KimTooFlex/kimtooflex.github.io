@@ -4,10 +4,10 @@ title: "KimTools / Controls / PictureBox"
 description: "A modern, customizable PictureBox control supporting rounded corners, custom border styles, image filters, and dynamic gradient/brush masking."
 source: "https://kimtoo.net/controls/kt-picture-box/"
 path: /controls/kt-picture-box/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.358Z"
+  generated_at: "2026-12-13T09:39:07.795Z"
 ---
 ---
 title: "KimTools / Controls / PictureBox"

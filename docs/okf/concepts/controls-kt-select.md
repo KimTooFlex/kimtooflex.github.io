@@ -4,10 +4,10 @@ title: "KimTools / Controls / Select"
 description: "A fully owner-drawn dropdown with rounded corners, theme-aware colors, adjustable indicator styles, and independent styling for the closed surface and dropdown list items."
 source: "https://kimtoo.net/controls/kt-select/"
 path: /controls/kt-select/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.458Z"
+  generated_at: "2026-12-13T09:39:07.828Z"
 ---
 ---
 title: "KimTools / Controls / Select"

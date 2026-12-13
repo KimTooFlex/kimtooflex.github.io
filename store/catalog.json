@@ -1,0 +1,22 @@
+[
+    {
+        "id":  "kimtools",
+        "title":  "KimTools WinForms",
+        "tagline":  "The design-first way to build beautiful WinForms — with or without AI",
+        "type":  "ui-framework",
+        "price":  8,
+        "was":  8,
+        "image":  "https://kimtoo.net/images/top_img.png",
+        "url":  "./kimtools/"
+    },
+    {
+        "id":  "browser",
+        "title":  "Browser Template",
+        "tagline":  "A ready-to-use browser application template built with C# and KimTools.",
+        "type":  "project-template",
+        "price":  16,
+        "was":  16,
+        "image":  "",
+        "url":  "./browser/"
+    }
+]

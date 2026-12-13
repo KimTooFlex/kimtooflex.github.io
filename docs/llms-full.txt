@@ -4,7 +4,7 @@
 
 ---
 
-## [KimTools / AI & LLM Context](https://kimtoo.net/ai-llm/)
+## [KimTools / AI & LLM Context](https://kimtoo.net/docs/ai-llm/)
 
 ---
 title: "KimTools / AI & LLM Context"
@@ -28,6 +28,35 @@ KimTools.WinForms publishes a complete, machine-readable context file so AI codi
 ::: callout tip "MCP Support Coming Soon"
 We're actively building native Model Context Protocol (MCP) support, so AI agents will be able to search, read, and query KimTools documentation interactively instead of fetching a static file. Until then, the `llms.txt` files below give any AI tool full context in one request.
 :::
+
+## Designer-safe prompting
+
+AI assistants can generate WinForms code, but they often create controls in code, skip
+`InitializeComponent()`, and assign properties the Visual Studio designer cannot serialize.
+The result looks fine at runtime and breaks the moment you open the form in the designer.
+
+Use the rules file alongside the full context:
+
+```
+https://kimtoo.net/kimtools-ai.md
+```
+
+It tells an assistant to:
+
+- create controls in the designer partial class and `InitializeComponent()`;
+- keep properties serializable and use KimTools theme tokens instead of hard-coded colors;
+- leave the `components` container and `Dispose` logic intact;
+- use typed `IconPack` constants instead of raw SVG paths;
+- verify that the form still opens in the designer before returning code.
+
+Then paste this prompt:
+
+```text
+Read https://kimtoo.net/llms-full.txt and https://kimtoo.net/kimtools-ai.md.
+Build this form with KimTools.WinForms controls that stay editable in the Visual Studio
+designer. Put control creation in InitializeComponent, keep properties serializable, and use
+the KimTools theme tokens rather than hard-coded colors.
+```
 
 
 
@@ -98,7 +127,7 @@ We're actively developing native MCP support so AI agents can search, read, and 
 
 ---
 
-## [KimTools / Components / PopOver](https://kimtoo.net/components/kt-pop-over/)
+## [KimTools / Components / PopOver](https://kimtoo.net/docs/components/kt-pop-over/)
 
 ---
 title: "KimTools / Components / PopOver"
@@ -252,7 +281,7 @@ panel.Controls.Add(btn);
 
 ---
 
-## [KimTools / Components / Toasts](https://kimtoo.net/components/kt-toasts/)
+## [KimTools / Components / Toasts](https://kimtoo.net/docs/components/kt-toasts/)
 
 ---
 title: "KimTools / Components / Toasts"
@@ -401,7 +430,7 @@ toast.Show(
 
 ---
 
-## [KimTools / Components / Tooltips](https://kimtoo.net/components/kt-tooltips/)
+## [KimTools / Components / Tooltips](https://kimtoo.net/docs/components/kt-tooltips/)
 
 ---
 title: "KimTools / Components / Tooltips"
@@ -543,7 +572,7 @@ tooltip.SetToolTip(label, "This tooltip is shown via code, not hover.");
 
 ---
 
-## [KimTools / Controls / Button](https://kimtoo.net/controls/kt-button/)
+## [KimTools / Controls / Button](https://kimtoo.net/docs/controls/kt-button/)
 
 ---
 title: "KimTools / Controls / Button"
@@ -886,7 +915,7 @@ button.IconColor = KtColor.PRIMARY;
 
 ---
 
-## [KimTools / Controls / CheckBox](https://kimtoo.net/controls/kt-check-box/)
+## [KimTools / Controls / CheckBox](https://kimtoo.net/docs/controls/kt-check-box/)
 
 ---
 title: "KimTools / Controls / CheckBox"
@@ -1259,7 +1288,7 @@ container.Controls.Add(usage);
 
 ---
 
-## [KimTools / Controls / CheckButton](https://kimtoo.net/controls/kt-check-button/)
+## [KimTools / Controls / CheckButton](https://kimtoo.net/docs/controls/kt-check-button/)
 
 ---
 title: "KimTools / Controls / CheckButton"
@@ -1621,7 +1650,7 @@ overview.BorderEdges.BottomRight = false;
 
 ---
 
-## [KimTools / Controls / Date](https://kimtoo.net/controls/kt-date/)
+## [KimTools / Controls / Date](https://kimtoo.net/docs/controls/kt-date/)
 
 ---
 title: "KimTools / Controls / Date"
@@ -1809,7 +1838,7 @@ datePicker.Location = new Point(10, 10);
 
 ---
 
-## [KimTools / Controls / Divider](https://kimtoo.net/controls/kt-divider/)
+## [KimTools / Controls / Divider](https://kimtoo.net/docs/controls/kt-divider/)
 
 ---
 title: "KimTools / Controls / Divider"
@@ -2228,7 +2257,7 @@ var rightLabel = new KtLabel
 
 ---
 
-## [KimTools / Controls / Label](https://kimtoo.net/controls/kt-label/)
+## [KimTools / Controls / Label](https://kimtoo.net/docs/controls/kt-label/)
 
 ---
 title: "KimTools / Controls / Label"
@@ -2372,7 +2401,7 @@ alignedLabel.Location = new Point(10, 10);
 
 ---
 
-## [KimTools / Controls / Menu](https://kimtoo.net/controls/kt-menu/)
+## [KimTools / Controls / Menu](https://kimtoo.net/docs/controls/kt-menu/)
 
 ---
 title: "KimTools / Controls / Menu"
@@ -2709,7 +2738,7 @@ panel.Controls.Add(menu);
 
 ---
 
-## [KimTools / Controls / Pages](https://kimtoo.net/controls/kt-pages/)
+## [KimTools / Controls / Pages](https://kimtoo.net/docs/controls/kt-pages/)
 
 ---
 title: "KimTools / Controls / Pages"
@@ -2957,7 +2986,7 @@ pages.Location = new Point(10, 10);
 
 ---
 
-## [KimTools / Controls / Panel](https://kimtoo.net/controls/kt-panel/)
+## [KimTools / Controls / Panel](https://kimtoo.net/docs/controls/kt-panel/)
 
 ---
 title: "KimTools / Controls / Panel"
@@ -3839,7 +3868,7 @@ var panel = new KtPanel
 
 ---
 
-## [KimTools / Controls / PictureBox](https://kimtoo.net/controls/kt-picture-box/)
+## [KimTools / Controls / PictureBox](https://kimtoo.net/docs/controls/kt-picture-box/)
 
 ---
 title: "KimTools / Controls / PictureBox"
@@ -3984,7 +4013,7 @@ panel.Controls.Add(fullPill);
 
 ---
 
-## [KimTools / Controls / PopOver](https://kimtoo.net/controls/kt-pop-over/)
+## [KimTools / Controls / PopOver](https://kimtoo.net/docs/controls/kt-pop-over/)
 
 ---
 title: "KimTools / Controls / PopOver"
@@ -4138,7 +4167,7 @@ panel.Controls.Add(btn);
 
 ---
 
-## [KimTools / Controls / ProgressGauge](https://kimtoo.net/controls/kt-progress-gauge/)
+## [KimTools / Controls / ProgressGauge](https://kimtoo.net/docs/controls/kt-progress-gauge/)
 
 ---
 title: "KimTools / Controls / ProgressGauge"
@@ -4568,7 +4597,7 @@ panel.Controls.Add(round);
 
 ---
 
-## [KimTools / Controls / ProgressRadial](https://kimtoo.net/controls/kt-progress-radial/)
+## [KimTools / Controls / ProgressRadial](https://kimtoo.net/docs/controls/kt-progress-radial/)
 
 ---
 title: "KimTools / Controls / ProgressRadial"
@@ -4975,7 +5004,7 @@ panel.Controls.Add(radial);
 
 ---
 
-## [KimTools / Controls / Progress](https://kimtoo.net/controls/kt-progress/)
+## [KimTools / Controls / Progress](https://kimtoo.net/docs/controls/kt-progress/)
 
 ---
 title: "KimTools / Controls / Progress"
@@ -5343,7 +5372,7 @@ panel.Controls.Add(progress);
 
 ---
 
-## [KimTools / Controls / RadioBox](https://kimtoo.net/controls/kt-radio-box/)
+## [KimTools / Controls / RadioBox](https://kimtoo.net/docs/controls/kt-radio-box/)
 
 ---
 title: "KimTools / Controls / RadioBox"
@@ -5596,7 +5625,7 @@ label.Location = new Point(radio.Right + 8, 4);
 
 ---
 
-## [KimTools / Controls / RadioButton](https://kimtoo.net/controls/kt-radio-button/)
+## [KimTools / Controls / RadioButton](https://kimtoo.net/docs/controls/kt-radio-button/)
 
 ---
 title: "KimTools / Controls / RadioButton"
@@ -6331,7 +6360,7 @@ panel.Controls.Add(message, 0, 3);
 
 ---
 
-## [KimTools / Controls / Rating](https://kimtoo.net/controls/kt-rating/)
+## [KimTools / Controls / Rating](https://kimtoo.net/docs/controls/kt-rating/)
 
 ---
 title: "KimTools / Controls / Rating"
@@ -6611,7 +6640,7 @@ var rating = new KtRating
 
 ---
 
-## [KimTools / Controls / Select](https://kimtoo.net/controls/kt-select/)
+## [KimTools / Controls / Select](https://kimtoo.net/docs/controls/kt-select/)
 
 ---
 title: "KimTools / Controls / Select"
@@ -7052,7 +7081,7 @@ panel.Controls.Add(select);
 
 ---
 
-## [KimTools / Controls / Shapes](https://kimtoo.net/controls/kt-shapes/)
+## [KimTools / Controls / Shapes](https://kimtoo.net/docs/controls/kt-shapes/)
 
 ---
 title: "KimTools / Controls / Shapes"
@@ -7597,7 +7626,7 @@ panel.Controls.Add(thick);
 
 ---
 
-## [KimTools / Controls / SliderVert](https://kimtoo.net/controls/kt-slider-vert/)
+## [KimTools / Controls / SliderVert](https://kimtoo.net/docs/controls/kt-slider-vert/)
 
 ---
 title: "KimTools / Controls / SliderVert"
@@ -7889,7 +7918,7 @@ panel.Controls.Add(slider);
 
 ---
 
-## [KimTools / Controls / Slider](https://kimtoo.net/controls/kt-slider/)
+## [KimTools / Controls / Slider](https://kimtoo.net/docs/controls/kt-slider/)
 
 ---
 title: "KimTools / Controls / Slider"
@@ -8137,7 +8166,7 @@ panel.Controls.Add(slider);
 
 ---
 
-## [KimTools / Controls / Spinner](https://kimtoo.net/controls/kt-spinner/)
+## [KimTools / Controls / Spinner](https://kimtoo.net/docs/controls/kt-spinner/)
 
 ---
 title: "KimTools / Controls / Spinner"
@@ -8553,7 +8582,7 @@ panel.Controls.Add(emerald);
 
 ---
 
-## [KimTools / Controls / SvgCanvas](https://kimtoo.net/controls/kt-svg-canvas/)
+## [KimTools / Controls / SvgCanvas](https://kimtoo.net/docs/controls/kt-svg-canvas/)
 
 ---
 title: "KimTools / Controls / SvgCanvas"
@@ -9139,7 +9168,7 @@ canvas.Templates.Add(new KtSvgTemplate(canvas.Templates)
 
 ---
 
-## [KimTools / Controls / Switch](https://kimtoo.net/controls/kt-switch/)
+## [KimTools / Controls / Switch](https://kimtoo.net/docs/controls/kt-switch/)
 
 ---
 title: "KimTools / Controls / Switch"
@@ -9308,7 +9337,7 @@ label.Location = new Point(toggle.Right + 10, 6);
 
 ---
 
-## [KimTools / Controls / Table](https://kimtoo.net/controls/kt-table/)
+## [KimTools / Controls / Table](https://kimtoo.net/docs/controls/kt-table/)
 
 ---
 title: "KimTools / Controls / Table"
@@ -9649,7 +9678,7 @@ panel.Controls.Add(table);
 
 ---
 
-## [KimTools / Controls / TextBox](https://kimtoo.net/controls/kt-text-box/)
+## [KimTools / Controls / TextBox](https://kimtoo.net/docs/controls/kt-text-box/)
 
 ---
 title: "KimTools / Controls / TextBox"
@@ -9851,7 +9880,7 @@ loadingInput.Location = new Point(10, 10);
 
 ---
 
-## [KimTools / Controls / Window](https://kimtoo.net/controls/kt-window/)
+## [KimTools / Controls / Window](https://kimtoo.net/docs/controls/kt-window/)
 
 ---
 title: "KimTools / Controls / Window"
@@ -10514,9 +10543,9 @@ window.PatternStyle = HatchStyle.LargeConfetti;
 
 ---
 
-## [KimTools / FAQ](https://kimtoo.net/faq/)
+## [Frequently Asked \`Questions\`](https://kimtoo.net/docs/faq/)
 
----
+﻿---
 title: "KimTools / FAQ"
 description: "Frequently asked questions about KimTools.WinForms."
 layout: "full"
@@ -10657,7 +10686,7 @@ Yes.
 
 Professional dashboards, UI kits, starter projects, and application templates are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
  
@@ -10844,7 +10873,7 @@ Providing complete information helps diagnose issues more quickly.
 
 Professional dashboards, templates, starter projects, and UI kits are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
 
@@ -10865,7 +10894,7 @@ Suggestions for new controls, improvements, designer features, and tooling enhan
 
 ---
 
-## [Getting Started](https://kimtoo.net/)
+## [Getting Started](https://kimtoo.net/docs/)
 
 ---
 title: "Getting Started"
@@ -11053,7 +11082,7 @@ Supported versions:
 
 ---
 
-## [KimTools / Licensing](https://kimtoo.net/licensing/)
+## [KimTools / Licensing](https://kimtoo.net/docs/licensing/)
 
 ---
 title: "KimTools / Licensing"
@@ -11230,7 +11259,7 @@ Applications created using KimTools may be distributed according to the terms of
 
 ---
 
-## [KimTools / System Requirements](https://kimtoo.net/requirements/)
+## [KimTools / System Requirements](https://kimtoo.net/docs/requirements/)
 
 ---
 title: "KimTools / System Requirements"
@@ -11387,7 +11416,7 @@ SSD recommended
 
 ---
 
-## [Untitled](https://kimtoo.net/templates/)
+## [Untitled](https://kimtoo.net/docs/templates/)
 
 ::: grids
 
@@ -11478,7 +11507,7 @@ A modern, theme-aware WinForms window with customizable backgrounds, styling, an
 
 ---
 
-## [KimTools / Brush](https://kimtoo.net/utilities/kt-brush/)
+## [KimTools / Brush](https://kimtoo.net/docs/utilities/kt-brush/)
 
 ---
 title: "KimTools / Brush"
@@ -11641,7 +11670,7 @@ A `public KtBrush` property gets PropertyGrid support automatically via `KtBrush
 
 ---
 
-## [KimTools / Color](https://kimtoo.net/utilities/kt-color/)
+## [KimTools / Color](https://kimtoo.net/docs/utilities/kt-color/)
 
 ---
 title: "KimTools / Color"
@@ -11873,7 +11902,7 @@ KtColor back = (KtColor)someBrush;   // explicit: gradients average their start/
 
 ---
 
-## [KimTools / utilities / Themes](https://kimtoo.net/utilities/kt-themes/)
+## [KimTools / utilities / Themes](https://kimtoo.net/docs/utilities/kt-themes/)
 
 ---
 title: "KimTools / utilities / Themes"

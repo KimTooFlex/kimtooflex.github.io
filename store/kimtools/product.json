@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "featured": true,
+  "order": 1,
+  "title": "KimTools WinForms",
+  "tagline": "The design-first way to build beautiful WinForms — with or without AI",
+  "tier": "premium",
+  "type": "ui-framework",
+  "languages": ["csharp", "vb"],
+  "tags": ["winforms", "ui", "themes", "icons", "controls", "ai", "llms"],
+  "frameworks": [".NET Framework 4.6.2+", ".NET 8, 9, 10"],
+  "version": "26.0.0",
+  "kimtoolsVersion": "26.0.0",
+  "updated": "2026-12-13",
+  "demo": {
+    "label": "Watch the designer tour",
+    "url": "https://www.youtube.com/watch?v=UgHwt2fzvmI"
+  },
+  "seo": {
+    "title": "KimTools WinForms - Build Beautiful WinForms, Design-First & AI-Ready",
+    "description": "Designer-native WinForms controls, 35+ themes, 10,000+ icons and an llms.txt context that teaches AI assistants to write code that stays editable in the Visual Studio designer.",
+    "keywords": ["WinForms UI", "C# WinForms controls", "VB.NET WinForms", ".NET UI framework", "WinForms theming", "designer-compatible WinForms", "AI WinForms", "llms.txt", "KimTools"]
+  },
+  "screenshots": [
+    "https://kimtoo.net/images/top_img.png",
+    "https://kimtoo.net/images/ui-kit-dark.png",
+    "https://kimtoo.net/images/ui-kit-light.png"
+  ],
+  "screenshotAlt": ["KimTools WinForms controls overview", "KimTools UI kit, dark theme", "KimTools UI kit, light theme"],
+  "description": [
+    "KimTools is the design-first way to build beautiful WinForms. Forty-plus designer-native controls, a semantic theme engine, and 10,000+ icons — all placed from the Visual Studio toolbox and configured through the Properties window and smart tags.",
+    "It also ships a machine-readable llms.txt context, so Copilot, Cursor, Claude and ChatGPT generate WinForms code that still opens, drags and edits in the designer. C# and VB.NET on .NET Framework 4.6.2+ and .NET 8, 9 and 10. Built by the creator of the Bunifu Framework, a 5x Microsoft MVP."
+  ],
+  "highlights": [
+    "40+ designer-native controls and smart tags",
+    "35+ enterprise-grade themes and a semantic color engine",
+    "10,000+ SVG icons across FontAwesome, Heroicons and Tabler",
+    "AI-ready llms.txt context for designer-compatible code",
+    "Available on NuGet.org"
+  ],
+  "features": [
+    { "title": "Designer-native by default", "text": "Every control is created in InitializeComponent, serializes its properties, and survives a full designer round-trip." },
+    { "title": "AI-ready llms.txt context", "text": "Machine-readable docs teach assistants the designer-safe patterns before they write code." },
+    { "title": "40 modern customizable controls", "text": "Double-buffered GDI+ rendering and DPI-aware layout." },
+    { "title": "C# and VB.NET language support", "text": "Shared API surface and designer serialization." },
+    { "title": ".NET Framework and .NET Core targets", "text": "Supports .NET Framework 4.6.2+ and .NET 8, 9 and 10." },
+    { "title": "35+ enterprise-grade stylable themes", "text": "Light, dark and custom semantic palettes, switchable at runtime." },
+    { "title": "Tailwind-style semantic color system", "text": "Consistent tokens across controls, dialogs and the theme builder." },
+    { "title": "10,000+ precision vector icons (SVG)", "text": "Searchable in the IDE and in the visual designer at any DPI." },
+    { "title": "WYSIWYG designer UI editors", "text": "Visual editors integrated into Visual Studio and Rider." }
+  ],
+  "requirements": [
+    ".NET Framework 4.6.2, 4.7 or 4.8+, or .NET 8, 9 or 10",
+    "Visual Studio or JetBrains Rider (WinForms designer)",
+    "An AI assistant is optional — llms.txt works with any tool that accepts a URL"
+  ],
+  "changelog": [],
+  "faq": [
+    { "q": "Is it a subscription?", "a": "No. It is a one-time purchase with a lifetime license." },
+    { "q": "How many projects and activations do I get?", "a": "Unlimited projects and unlimited activations, and it is 100% royalty free." },
+    { "q": "Which languages are supported?", "a": "C# and Visual Basic (VB.NET)." },
+    { "q": "Does it work with AI assistants?", "a": "Yes. Point Copilot, Cursor, Claude or ChatGPT at https://kimtoo.net/llms-full.txt and https://kimtoo.net/kimtools-ai.md; the rules keep generated controls designer-compatible." },
+    { "q": "Where can I get the package?", "a": "KimTools.WinForms is available on NuGet.org." }
+  ]
+}

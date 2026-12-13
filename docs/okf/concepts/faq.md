@@ -1,15 +1,14 @@
 ---
 type: concept
-title: "KimTools / FAQ"
-description: "Frequently asked questions about KimTools.WinForms."
+title: "Frequently Asked `Questions`"
 source: "https://kimtoo.net/faq/"
 path: /faq/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.576Z"
+  generated_at: "2026-12-13T09:39:07.875Z"
 ---
----
+﻿---
 title: "KimTools / FAQ"
 description: "Frequently asked questions about KimTools.WinForms."
 layout: "full"
@@ -150,7 +149,7 @@ Yes.
 
 Professional dashboards, UI kits, starter projects, and application templates are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
  
@@ -337,7 +336,7 @@ Providing complete information helps diagnose issues more quickly.
 
 Professional dashboards, templates, starter projects, and UI kits are available from the official KimTools Store.
 
-**https://store.kimtoo.net**
+**https://kimtoo.net/store/**
 
 :::
 

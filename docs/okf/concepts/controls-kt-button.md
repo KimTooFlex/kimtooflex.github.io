@@ -4,10 +4,10 @@ title: "KimTools / Controls / Button"
 description: "A modern, fully customizable button control for WinForms, with built-in icon, gradient, and border support."
 source: "https://kimtoo.net/controls/kt-button/"
 path: /controls/kt-button/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.226Z"
+  generated_at: "2026-12-13T09:39:07.757Z"
 ---
 ---
 title: "KimTools / Controls / Button"

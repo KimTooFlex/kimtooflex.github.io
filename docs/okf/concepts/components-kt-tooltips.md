@@ -4,10 +4,10 @@ title: "KimTools / Components / Tooltips"
 description: "Provides enhanced ToolTips with rich customization including icons, HTML content, fade animations, auto-close timing, shadow effects, and extender provider support for associating tips with any control."
 source: "https://kimtoo.net/components/kt-tooltips/"
 path: /components/kt-tooltips/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.224Z"
+  generated_at: "2026-12-13T09:39:07.756Z"
 ---
 ---
 title: "KimTools / Components / Tooltips"

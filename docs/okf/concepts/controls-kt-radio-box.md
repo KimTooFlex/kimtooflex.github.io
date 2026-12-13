@@ -4,10 +4,10 @@ title: "KimTools / Controls / RadioBox"
 description: "A customizable, stylish radio button control for WinForms with built-in binding and color states."
 source: "https://kimtoo.net/controls/kt-radio-box/"
 path: /controls/kt-radio-box/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.420Z"
+  generated_at: "2026-12-13T09:39:07.821Z"
 ---
 ---
 title: "KimTools / Controls / RadioBox"

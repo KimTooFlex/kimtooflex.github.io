@@ -16,6 +16,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/3.4.21/vue.global.prod.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="../assets/js/kt-themes.js"></script>
     <style>
         /* Theme tokens. Defaults = Purple Ember; the app overwrites them on :root from the selected theme. */
         :root {
@@ -779,7 +780,8 @@
                 <div class="text-lg font-bold">Ship it with KimTools</div>
                 <div class="mut text-sm">One license, every control, themed with the code you just copied.</div>
             </div>
-            <div class="flex gap-2"><a class="btn btn-o" href="https://kimtoo.net/docs">Read the docs</a><a
+            <div class="flex flex-wrap gap-2"><a class="btn btn-o" download href="../assets/css/kt-themes.css">presets.css</a><a
+                    class="btn btn-o" href="https://kimtoo.net/docs">Read the docs</a><a
                     class="btn btn-p" href="https://kimtoo.net/#pricing">See pricing</a></div>
         </section>
     </main>
@@ -788,45 +790,8 @@
 </div>
 
 <script>
-    const R = (h, o) => ({hex: h, on: o || null});
-    // role entries: [hex, contentHex or null for Color.Empty]
-    const mk = (name, base, roles) => ({
-        name,
-        content: base[0],
-        base1: base[1],
-        base2: base[2],
-        base3: base[3],
-        primary: roles[0],
-        secondary: roles[1],
-        accent: roles[2],
-        success: roles[3],
-        info: roles[4],
-        warning: roles[5],
-        error: roles[6],
-        neutral: [base[3], base[0]]
-    });
-    const W = 'F5F5F5';
-    const presets = [
-        mk('Purple Ember', ['EDE9F6', '0B0910', '15111D', '221C2E'], [['8B5CF6', 'F5F5F5'], ['F97316', '16100A'], ['F472B6', '16100A'], ['34D399', '16100A'], ['60A5FA', '16100A'], ['FBBF24', '16100A'], ['F87171', '16100A']]),
-        mk('My Dark Theme', ['EEF2F6', '080B0F', '171F27', '242E39'], [['0D9488', W], ['0C8C5F', W], ['0287A9', W], ['1CAE8C', W], ['3E9BE0', W], ['E0A13A', W], ['E5645F', W]]),
-        mk('Clean Light', ['1F2937', 'FFFFFF', 'F3F4F6', 'E5E7EB'], [['2563EB', 'FFFFFF'], ['7C3AED', 'FFFFFF'], ['DB2777', 'FFFFFF'], ['16A34A', 'FFFFFF'], ['0EA5E9', 'FFFFFF'], ['D97706', 'FFFFFF'], ['DC2626', 'FFFFFF']]),
-        mk('Nord', ['ECEFF4', '2E3440', '3B4252', '434C5E'], [['88C0D0', '2E3440'], ['81A1C1', '2E3440'], ['B48EAD', '2E3440'], ['A3BE8C', '2E3440'], ['5E81AC', 'ECEFF4'], ['EBCB8B', '2E3440'], ['BF616A', 'ECEFF4']]),
-        mk('Dracula', ['F8F8F2', '1E1F29', '282A36', '44475A'], [['BD93F9', '282A36'], ['FF79C6', '282A36'], ['8BE9FD', '282A36'], ['50FA7B', '282A36'], ['6272A4', 'F8F8F2'], ['F1FA8C', '282A36'], ['FF5555', 'F8F8F2']]),
-        mk('Rose Light', ['3F2A33', 'FFF8FA', 'FCE7EE', 'F8D0DD'], [['E11D48', 'FFFFFF'], ['F97316', 'FFFFFF'], ['A855F7', 'FFFFFF'], ['16A34A', 'FFFFFF'], ['0EA5E9', 'FFFFFF'], ['EAB308', '3F2A33'], ['B91C1C', 'FFFFFF']]),
-        mk('Forest Night', ['E8F0E9', '0D1410', '16221B', '223229'], [['22C55E', '0D1410'], ['84CC16', '0D1410'], ['14B8A6', '0D1410'], ['4ADE80', '0D1410'], ['38BDF8', '0D1410'], ['FACC15', '0D1410'], ['F87171', '0D1410']]),
-        mk('Catppuccin Mocha', ['CDD6F4', '181825', '1E1E2E', '313244'], [['89B4FA', '1E1E2E'], ['CBA6F7', '1E1E2E'], ['F5C2E7', '1E1E2E'], ['A6E3A1', '1E1E2E'], ['89DCEB', '1E1E2E'], ['F9E2AF', '1E1E2E'], ['F38BA8', '1E1E2E']]),
-        mk('Catppuccin Latte', ['4C4F69', 'EFF1F5', 'E6E9EF', 'CCD0DA'], [['1E66F5', 'FFFFFF'], ['8839EF', 'FFFFFF'], ['EA76CB', 'FFFFFF'], ['40A02B', 'FFFFFF'], ['04A5E5', 'FFFFFF'], ['DF8E1D', '4C4F69'], ['D20F39', 'FFFFFF']]),
-        mk('Tokyo Night', ['C0CAF5', '16161E', '1A1B26', '292E42'], [['7AA2F7', '16161E'], ['BB9AF7', '16161E'], ['7DCFFF', '16161E'], ['9ECE6A', '16161E'], ['2AC3DE', '16161E'], ['E0AF68', '16161E'], ['F7768E', '16161E']]),
-        mk('One Dark', ['ABB2BF', '21252B', '282C34', '3E4451'], [['61AFEF', '282C34'], ['C678DD', '282C34'], ['56B6C2', '282C34'], ['98C379', '282C34'], ['4FA6ED', '282C34'], ['E5C07B', '282C34'], ['E06C75', '282C34']]),
-        mk('Gruvbox Dark', ['EBDBB2', '1D2021', '282828', '3C3836'], [['83A598', '282828'], ['D3869B', '282828'], ['FE8019', '282828'], ['B8BB26', '282828'], ['8EC07C', '282828'], ['FABD2F', '282828'], ['FB4934', '282828']]),
-        mk('Solarized Dark', ['93A1A1', '002B36', '073642', '0A4655'], [['268BD2', 'FDF6E3'], ['6C71C4', 'FDF6E3'], ['2AA198', 'FDF6E3'], ['859900', 'FDF6E3'], ['3B9AD9', 'FDF6E3'], ['B58900', 'FDF6E3'], ['DC322F', 'FDF6E3']]),
-        mk('Solarized Light', ['586E75', 'FDF6E3', 'EEE8D5', 'E0DAC5'], [['268BD2', 'FDF6E3'], ['6C71C4', 'FDF6E3'], ['2AA198', 'FDF6E3'], ['859900', 'FDF6E3'], ['3B9AD9', 'FDF6E3'], ['B58900', 'FDF6E3'], ['DC322F', 'FDF6E3']]),
-        mk('Monokai', ['F8F8F2', '1E1F1C', '272822', '3E3D32'], [['A6E22E', '272822'], ['AE81FF', '272822'], ['66D9EF', '272822'], ['A6E22E', '272822'], ['66D9EF', '272822'], ['E6DB74', '272822'], ['F92672', 'F8F8F2']]),
-        mk('GitHub Dark', ['E6EDF3', '0D1117', '161B22', '30363D'], [['2F81F7', 'FFFFFF'], ['A371F7', 'FFFFFF'], ['F778BA', '0D1117'], ['3FB950', '0D1117'], ['58A6FF', '0D1117'], ['D29922', '0D1117'], ['F85149', 'FFFFFF']]),
-        mk('GitHub Light', ['1F2328', 'FFFFFF', 'F6F8FA', 'D0D7DE'], [['0969DA', 'FFFFFF'], ['8250DF', 'FFFFFF'], ['BF3989', 'FFFFFF'], ['1A7F37', 'FFFFFF'], ['218BFF', 'FFFFFF'], ['9A6700', 'FFFFFF'], ['CF222E', 'FFFFFF']]),
-        mk('Material Ocean', ['8F93A2', '0F111A', '1A1C25', '292D3E'], [['82AAFF', '0F111A'], ['C792EA', '0F111A'], ['89DDFF', '0F111A'], ['C3E88D', '0F111A'], ['82AAFF', '0F111A'], ['FFCB6B', '0F111A'], ['F07178', '0F111A']]),
-    ];
-    presets.find(p => p.name === 'Gruvbox Dark').neutral = ['FE8019', '282828'];
+    // Presets come from assets/themes/presets.json via assets/js/kt-themes.js.
+    const presets = window.KtThemes.presets;
     const baseKeys = ['content', 'base1', 'base2', 'base3'];
     const roleKeys = ['primary', 'secondary', 'accent', 'neutral', 'info', 'success', 'warning', 'error'];
     const labels = {
@@ -873,7 +838,10 @@
                 });
             }
 
-            load(presets[0]);
+            const qp = new URLSearchParams(location.search).get('preset') || new URLSearchParams(location.search).get('theme');
+            const fromUrl = qp ? presets.find(p => p.slug === qp) : null;
+            load(fromUrl || presets[0]);
+            if (!fromUrl) {
             try {
                 const s = JSON.parse(localStorage.getItem(KEY) || 'null');
                 if (s && s.c) {
@@ -888,6 +856,7 @@
                     });
                 }
             } catch (e) {
+            }
             }
 
             function setHex(obj, k, e) {

@@ -4,10 +4,10 @@ title: "KimTools / Controls / Menu"
 description: "An expandable tree-style navigation menu supporting independently themeable state styles, gradient highlights, custom connector lines, checkboxes, and inline badge tags."
 source: "https://kimtoo.net/controls/kt-menu/"
 path: /controls/kt-menu/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.288Z"
+  generated_at: "2026-12-13T09:39:07.788Z"
 ---
 ---
 title: "KimTools / Controls / Menu"

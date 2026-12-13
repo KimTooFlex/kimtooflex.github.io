@@ -4,10 +4,10 @@ title: "KimTools / Controls / Progress"
 description: "A stylish progress indicator supporting dual-layer rendering, gradient fills, hatch patterns, rounded corners, per-edge border control, and animated spinner text."
 source: "https://kimtoo.net/controls/kt-progress/"
 path: /controls/kt-progress/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.409Z"
+  generated_at: "2026-12-13T09:39:07.819Z"
 ---
 ---
 title: "KimTools / Controls / Progress"

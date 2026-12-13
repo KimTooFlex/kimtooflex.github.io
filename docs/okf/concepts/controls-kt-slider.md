@@ -4,10 +4,10 @@ title: "KimTools / Controls / Slider"
 description: "A horizontal range slider with state-based theming, fill/outline thumb styles, thick/thin track borders, and smooth color transitions."
 source: "https://kimtoo.net/controls/kt-slider/"
 path: /controls/kt-slider/
-updated: 2026-09-02
+updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-09-02T18:39:56.477Z"
+  generated_at: "2026-12-13T09:39:07.837Z"
 ---
 ---
 title: "KimTools / Controls / Slider"
